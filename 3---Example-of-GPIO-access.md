@@ -21,6 +21,8 @@ We will use:
 
 Reading the source file you will see that:
 
+[Source code](https://github.com/padonion/rust-raspberry-pi4-aarch64-domotic/blob/master/examples/gpio-test/main.rs)
+
 - we create a constant for our pin #
 - we create a 1s duration variable
 - we create an accessor to the raspberry pin
