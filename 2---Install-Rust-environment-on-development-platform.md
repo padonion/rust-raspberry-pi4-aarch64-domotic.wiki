@@ -1,16 +1,16 @@
 ## Installation and configuration of 'rust' on our development platform
 
-In all my examples, I will use my laptop as development pltaform and send only the binaries to the Raspberry PI (I want my raspberry to be clean, not as a dev platform).
+In all my examples, I will use my laptop as development platform and send only the binaries to the Raspberry PI (I want my raspberry to be clean, not as a development platform).
 
 I will use ```rust``` as development language. Why ? Because:
 
 - it is fun to learn a new language
 - ```rust``` has an interesting concept of memory management and is very secure
-- ```rust``` has low level programation capability
+- ```rust``` has low level programming capability
 - ```rust``` create a standalone compiled binary
 - [finally I let you read all the other reasons there](https://www.rust-lang.org/).
 
-To install it on your laptop folling the installation instruction: [Install Rust](https://www.rust-lang.org/tools/install)
+To install it on your laptop following the installation instruction: [Install Rust](https://www.rust-lang.org/tools/install)
 
 Now we need to add the cross-compilation for ```aarch64```. For linux (Ubuntu to be more precise) you have to install first the compiler tools with this command line (I let you figure out how to install aarch64 compiler on your OS):
 ```sh
@@ -90,7 +90,7 @@ Process ./hello-world created; pid = 2509
 Listening on port 2345
 ```
 
-Now on the laptop, we need to install ```gdb-multiarch``` because remember that we are cross compiling, and therefore the binary we are going to debug is not an intel x64 format.
+Now on the laptop, we need to install ```gdb-multiarch``` because remember that we are cross compiling, and therefore the binary we are going to debug is not an Intel x64 format.
 
 On the development machine (my laptop):
 ```bash
