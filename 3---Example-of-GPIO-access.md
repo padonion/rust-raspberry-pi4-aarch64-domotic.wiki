@@ -12,7 +12,6 @@ For this experimentation we will plug the cable as follow:
 - The Black wire on the GND (pin 6 of Raspberry IOs connector)
 - The Red wire on the 3.3V (pin 1 of the Raspberry IOs connector)
 - The White wire on the GPIO23 (pin 16 of the Raspberry IOs connector)
-```
 
 We will use:
 
